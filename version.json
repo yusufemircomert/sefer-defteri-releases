@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "1.1.1",
-                    "build":  4,
-                    "url":  "https://github.com/yusufemircomert/sefer-defteri-releases/releases/download/v1.1.1/SeferDefteri-Sofor.apk",
-                    "notes":  "Birden fazla şoför desteği, \u0027Bu sefere kim gidiyor?\u0027 seçimi, yakıt tüketimi (L/100 km), kilometre kontrolü ve uygulama içi güncelleme."
+                    "version":  "1.1.2",
+                    "build":  5,
+                    "url":  "https://github.com/yusufemircomert/sefer-defteri-releases/releases/download/v1.1.2/SeferDefteri-Sofor.apk",
+                    "notes":  "Küçük teknik iyileştirmeler ve kararlılık güncellemeleri."
                 },
     "windows":  {
-                    "version":  "1.1.1",
-                    "build":  4,
-                    "url":  "https://github.com/yusufemircomert/sefer-defteri-releases/releases/download/v1.1.1/SeferDefteri-Sahip-Windows.zip",
-                    "notes":  "Birden fazla şoför desteği, \u0027Bu sefere kim gidiyor?\u0027 seçimi, yakıt tüketimi (L/100 km), kilometre kontrolü ve uygulama içi güncelleme."
+                    "version":  "1.1.2",
+                    "build":  5,
+                    "url":  "https://github.com/yusufemircomert/sefer-defteri-releases/releases/download/v1.1.2/SeferDefteri-Sahip-Windows.zip",
+                    "notes":  "Küçük teknik iyileştirmeler ve kararlılık güncellemeleri."
                 }
 }
